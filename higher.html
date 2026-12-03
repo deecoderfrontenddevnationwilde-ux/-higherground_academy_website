@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higherground Academy | Ibeju-Lekki</title>
+    <link rel="stylesheet" href="/higher.css?v=4">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <!-- ===== TOP UTILITY BAR ===== -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span><i class='bx bx-envelope'></i> info@highergroundacademy.com</span>
+            <span><i class='bx bx-phone-call'></i> +234 813 453 4567</span>
+            <span><i class='bx bx-time-five'></i> School Hours: Mon - Fri (7:30 AM - 5:00 PM)</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+            <a href="#"><i class='bx bxl-twitter'></i></a>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Higherground Academy logo">
+        </div>
+        <ul id="nav-list">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="#cbt-centre">CBT Centre</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <div class="header-cta">
+            <button class="btn-ghost" onclick="location.href='#'">Portal Login</button>
+            <button class="btn-solid" onclick="location.href='admissions.html'">Enrollment Portal</button>
+        </div>
+        <button type="button" class="bx bx-menu menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-list"></button>
+    </header>
+
+    <!-- ===== HERO SLIDER ===== -->
+    <section class="hero-section" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('img/higherground_school_bg.jpg');">
+                <div class="hero-overlay">
+                    <div class="hero-items">
+                        <h1>Nurturing Academic Excellence and Strong Moral Values</h1>
+                        <h2>Welcome to Higherground Academy, Ibeju-Lekki. A serene day and boarding environment blending the integrated Nigerian-British curriculum with modern digital literacy.</h2>
+                        <button onclick="location.href='admissions.html'">Start Your Admission Process Today</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('img/ict.jpg');">
+                <div class="hero-overlay">
+                    <div class="hero-items">
+                        <h1>Empowering the Next Generation of Tech-Driven Leaders</h1>
+                        <h2>Hands-on tech literacy integrated into daily learning schedules to prepare students for a digital global economy.</h2>
+                        <button onclick="location.href='#facilities'">Explore Our Facilities</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('img/science-lab.jpg');">
+                <div class="hero-overlay">
+                    <div class="hero-items">
+                        <h1>A Safe Space for Critical Thinkers and Innovators</h1>
+                        <h2>Discover a disciplined community where early childhood curiosity blossoms into senior secondary academic breakthroughs.</h2>
+                        <button onclick="location.href='#contact'">Schedule a School Tour</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="arrow prev" id="prev-slide"><i class='bx bx-chevron-left'></i></button>
+        <button class="arrow next" id="next-slide"><i class='bx bx-chevron-right'></i></button>
+        <div class="dots" id="slider-dots"></div>
+    </section>
+
+    <!-- ===== QUICK STATS ===== -->
+    <section class="stats-bar">
+        <div class="stat">
+            <h1><span class="counter" data-target="100" data-suffix="%">0</span></h1>
+            <p>Exam Success Rate (WAEC / NECO / JAMB)</p>
+        </div>
+        <div class="stat">
+            <h1><span class="counter" data-target="250" data-suffix="+">0</span></h1>
+            <p>Capacity Government-Approved CBT Centre</p>
+        </div>
+        <div class="stat">
+            <h1><span class="counter" data-target="15" data-suffix=":1">0</span></h1>
+            <p>Student-to-Teacher Classroom Ratio</p>
+        </div>
+        <div class="stat">
+            <h1><span class="counter" data-target="10" data-suffix="+">0</span></h1>
+            <p>Standard Specialized Labs &amp; Creative Studios</p>
+        </div>
+    </section>
+
+    <!-- ===== WELCOME ADDRESS ===== -->
+    <section class="welcome">
+        <h1 class="title">WELCOME ADDRESS</h1>
+        <div class="welcome-greetings">
+            <div class="welcome-img">
+                <img src="img/director.jpg" alt="School Director smiling at desk">
+            </div>
+            <div class="welcome-text">
+                <h2 class="fromthe">Welcome from the School Management</h2>
+                <p class="subtitle">Dedicated to building total children through premium education.</p>
+                <p>At Higherground Academy, we believe every child has a unique potential waiting to be unlocked. Our comprehensive educational programs span from early childhood creche through to senior secondary levels. We operate on a foundational philosophy that balances strict academic discipline with unconditional care. By merging international standard facilities with seasoned educators, we ensure that learning remains engaging, practical, and impactful.</p>
+                <p>Our campus is intentionally built outside the city bustle to provide a secure, quiet haven perfect for focus. We do not just teach textbooks; we build character, refine morals, and expose minds to modern technological competencies. We provide a safe, disciplined, and technologically driven space where students blossom into independent thinkers and global citizens. We invite you to explore our ecosystem and join our growing family.</p>
+                <p class="signature">— Executive Management Board, Higherground Academy.</p>
+                <div class="btn">
+                    <button onclick="location.href='admissions.html'">Enrollment Portal</button>
+                    <button onclick="location.href='#contact'">Contact Registrar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="our-services">
+        <h1 class="titles">OUR SERVICES &amp; ACADEMICS AT A GLANCE</h1>
+        <p class="section-sub">We offer the best education and support for your child</p>
+        <div class="services-grid">
+            <div class="services-items">
+                <i class='bx bxs-book-heart'></i>
+                <div class="content">
+                    <h1>Early Years &amp; Preschool</h1>
+                    <span class="focus-tag">Creche • Toddler • Nursery • Kindergarten</span>
+                    <h2>A warm, stimulating environment focusing on foundational cognitive, sensory-motor and social development using Montessori-inspired learning tools.</h2>
+                </div>
+            </div>
+            <div class="services-items">
+                <i class='bx bxs-graduation'></i>
+                <div class="content">
+                    <h1>Primary Education</h1>
+                    <span class="focus-tag">Basic Tiers 1 – 6</span>
+                    <h2>Broad-based learning utilizing a blended Nigerian-British approach to establish critical literacy, mathematical logic and scientific inquiry foundations.</h2>
+                </div>
+            </div>
+            <div class="services-items">
+                <i class='bx bxs-school'></i>
+                <div class="content">
+                    <h1>Secondary Education</h1>
+                    <span class="focus-tag">JSS1 – 3 &amp; SSS1 – 3</span>
+                    <h2>Rigorous preparation for national and international junior/senior secondary certificate examinations (BECE, WAEC, NECO).</h2>
+                </div>
+            </div>
+            <div class="services-items">
+                <i class='bx bxs-home-heart'></i>
+                <div class="content">
+                    <h1>Boarding Facilities</h1>
+                    <span class="focus-tag">Secured On-Campus Hostels</span>
+                    <h2>Secure, comfortable and highly monitored separate-gender residential hostels featuring continuous power supply, balanced nutrition and dedicated evening tutoring.</h2>
+                </div>
+            </div>
+            <div class="services-items">
+                <i class='bx bx-desktop'></i>
+                <div class="content">
+                    <h1>Certified CBT Centre</h1>
+                    <span class="focus-tag">Government-Approved Facility</span>
+                    <h2>A state-of-the-art testing facility with over 250 high-speed systems for JAMB, WAEC and NECO exams — available for internal training and external candidate bookings.</h2>
+                </div>
+            </div>
+            <div class="services-items">
+                <i class='bx bxs-football'></i>
+                <div class="content">
+                    <h1>Co-Curricular Clubs</h1>
+                    <span class="focus-tag">Arts • Coding • Music • Sports</span>
+                    <h2>Holistic talent development pathways including interactive STEAM coding classes, public speaking clinics, swimming, football and instrumental music mastery.</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="why-us alt-bg">
+        <h1 class="title">WHY CHOOSE US</h1>
+        <p class="section-sub">The Higherground advantage for every child</p>
+        <div class="why-grid">
+            <div class="why-item">
+                <i class='bx bx-check-shield'></i>
+                <div>
+                    <h2>Government-Approved Standards</h2>
+                    <p>Fully certified infrastructural facilities matching federal ministry regulations for standard learning, security and national examination hosting.</p>
+                </div>
+            </div>
+            <div class="why-item">
+                <i class='bx bx-book-open'></i>
+                <div>
+                    <h2>Integrated Curriculum</h2>
+                    <p>A carefully mapped dual-curriculum structure ensuring seamless academic transitions into both top-tier local universities and international tertiary institutions.</p>
+                </div>
+            </div>
+            <div class="why-item">
+                <i class='bx bx-laptop'></i>
+                <div>
+                    <h2>ICT &amp; Digital Readiness</h2>
+                    <p>Hands-on computer-based learning integrated directly into daily schedules, preventing exam anxiety through early CBT platform exposure.</p>
+                </div>
+            </div>
+            <div class="why-item">
+                <i class='bx bx-wallet'></i>
+                <div>
+                    <h2>Flexible Tuition Options</h2>
+                    <p>Financial relief partnerships providing external access to flexible tuition finance options and termly school fee structures for parent ease.</p>
+                </div>
+            </div>
+            <div class="why-item">
+                <i class='bx bx-plus-medical'></i>
+                <div>
+                    <h2>24/7 Security &amp; Health Care</h2>
+                    <p>Gated campus perimeter with professional security teams, full CCTV tracking and a fully stocked on-site medical clinic staffed by certified nursing personnel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT US ===== -->
+    <section id="about">
+        <p class="section-tag">ABOUT US</p>
+        <h1 class="title">WHO WE ARE</h1>
+        <p class="section-sub">Building total children through premium education</p>
+        <div class="split">
+            <img src="img/campus.jpg" alt="Higherground Academy campus">
+            <div>
+                <h2>Our Story</h2>
+                <p>Higherground Academy was established along the Ibeju-Lekki axis to offer families a genuine alternative: a serene, secure, day and boarding school set intentionally outside the city bustle, perfect for focus and character formation.</p>
+                <p>From early childhood creche through to senior secondary, our comprehensive programs blend the integrated Nigerian-British curriculum with modern digital literacy, delivered by seasoned educators in international standard facilities.</p>
+                <p>Governed by the Executive Management Board, we operate on one foundational philosophy — strict academic discipline balanced with unconditional care. We do not just teach textbooks; we build character, refine morals, and expose minds to modern technological competencies.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="alt-bg">
+        <h1 class="title">MISSION, VISION &amp; PHILOSOPHY</h1>
+        <div class="cards-grid">
+            <div class="card">
+                <i class='bx bxs-bulb'></i>
+                <h3>Our Mission</h3>
+                <p>To nurture academic excellence, strong moral values and digital competence in every child through a safe, disciplined and stimulating learning environment.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-star'></i>
+                <h3>Our Vision</h3>
+                <p>To be the leading citadel of learning on the Ibeju-Lekki axis — raising independent thinkers and global citizens equipped for both top-tier local universities and international institutions.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-award'></i>
+                <h3>Our Philosophy</h3>
+                <p>Every child has a unique potential waiting to be unlocked. We balance strict academic discipline with unconditional care so learning remains engaging, practical and impactful.</p>
+            </div>
+        </div>
+        <h2 class="sub-heading">OUR CORE VALUES</h2>
+        <div class="cards-grid">
+            <div class="value-item">
+                <i class='bx bxs-award'></i>
+                <div>
+                    <h3>Academic Excellence</h3>
+                    <p>High standards, consistent results and a 100% exam success record.</p>
+                </div>
+            </div>
+            <div class="value-item">
+                <i class='bx bx-check-shield'></i>
+                <div>
+                    <h3>Moral Integrity</h3>
+                    <p>Character first — honesty, respect and responsibility in every student.</p>
+                </div>
+            </div>
+            <div class="value-item">
+                <i class='bx bx-time-five'></i>
+                <div>
+                    <h3>Discipline &amp; Focus</h3>
+                    <p>Structured routines that build independence and strong study habits.</p>
+                </div>
+            </div>
+            <div class="value-item">
+                <i class='bx bxs-bulb'></i>
+                <div>
+                    <h3>Innovation &amp; Technology</h3>
+                    <p>Digital literacy and CBT readiness woven into daily learning.</p>
+                </div>
+            </div>
+            <div class="value-item">
+                <i class='bx bxs-heart'></i>
+                <div>
+                    <h3>Care &amp; Community</h3>
+                    <p>Unconditional care — a second home for every boarder and day student.</p>
+                </div>
+            </div>
+            <div class="value-item">
+                <i class='bx bxs-star'></i>
+                <div>
+                    <h3>Leadership &amp; Service</h3>
+                    <p>Raising confident young leaders who serve their communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FACILITIES ===== -->
+    <section id="facilities">
+        <p class="section-tag">FACILITIES</p>
+        <h1 class="title">EXPLORE OUR CAMPUS</h1>
+        <p class="section-sub">10+ standard specialized facilities built for total learning</p>
+        <div class="cards-grid">
+            <div class="card">
+                <i class='bx bx-desktop'></i>
+                <h3>ICT &amp; CBT Laboratory</h3>
+                <p>A 250+ capacity government-approved digital testing centre with fiber-optic internet and standby power.</p>
+            </div>
+            <div class="card">
+                <i class='bx bx-atom'></i>
+                <h3>Science Laboratories</h3>
+                <p>Fully equipped Physics, Chemistry and Biology labs for practical, hands-on scientific inquiry.</p>
+            </div>
+            <div class="card">
+                <i class='bx bx-book-reader'></i>
+                <h3>Well-Stocked Library</h3>
+                <p>A quiet reading haven with textbooks, reference materials and digital resources.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-home-heart'></i>
+                <h3>Boarding Hostels</h3>
+                <p>Separate-gender residential hostels with continuous power, balanced nutrition and dedicated house parents.</p>
+            </div>
+            <div class="card">
+                <i class='bx bx-plus-medical'></i>
+                <h3>On-Site Medical Clinic</h3>
+                <p>Fully stocked clinic staffed by certified nursing personnel for round-the-clock health care.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-basketball'></i>
+                <h3>Sports Complex</h3>
+                <p>Football field, swimming pool and basketball court for physical development and talent discovery.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-music'></i>
+                <h3>Music &amp; Arts Studio</h3>
+                <p>Dedicated creative space for instrumental mastery, choir and creative arts expression.</p>
+            </div>
+            <div class="card">
+                <i class='bx bx-restaurant'></i>
+                <h3>Cafeteria</h3>
+                <p>Clean dining hall serving balanced, nutritious meals prepared under strict hygiene standards.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-shield'></i>
+                <h3>24/7 Security &amp; CCTV</h3>
+                <p>Gated campus perimeter with professional security teams and full CCTV tracking.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-plug'></i>
+                <h3>Constant Power Supply</h3>
+                <p>Generators and inverter backup ensure learning never stops, day or night.</p>
+            </div>
+        </div>
+        <div class="split mt-60">
+            <img src="img/campus.jpg" alt="Secure campus environment">
+            <div>
+                <h2>Safety &amp; Child Protection</h2>
+                <p>Every child at Higherground learns within a secure, fenced campus monitored around the clock. Our safeguarding measures include vetted professional security personnel, full CCTV coverage, controlled gate access, and certified nursing staff on site.</p>
+                <p>In the boarding houses, dedicated house parents provide supervision, mentorship and a genuine sense of home — because a child who feels safe is a child ready to learn.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CBT CENTRE ===== -->
+    <section id="cbt-centre" class="alt-bg">
+        <p class="section-tag">CBT CENTRE</p>
+        <h1 class="title">CERTIFIED CBT CENTRE</h1>
+        <p class="section-sub">A government-approved, 250+ capacity digital testing facility in Ibeju-Lekki</p>
+        <div class="mini-stats">
+            <div>
+                <h3>250+</h3>
+                <p>High-Speed Systems</p>
+            </div>
+            <div>
+                <h3>Fiber</h3>
+                <p>Dedicated Fiber-Optic Internet</p>
+            </div>
+            <div>
+                <h3>100%</h3>
+                <p>Government Approved</p>
+            </div>
+            <div>
+                <h3>24/7</h3>
+                <p>Standby Power Supply</p>
+            </div>
+        </div>
+        <h2 class="sub-heading">WORLD-CLASS TESTING INFRASTRUCTURE</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <i class='bx bx-desktop'></i>
+                <h3>Modern Systems</h3>
+                <p>Over 250 well-spaced workstations with up-to-date specifications and comfortable ergonomic seating.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-wifi'></i>
+                <h3>Fiber-Optic Connectivity</h3>
+                <p>Recently upgraded dedicated high-speed fiber line — zero network delays throughout every session.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-plug'></i>
+                <h3>Uninterrupted Power</h3>
+                <p>Standby generators and inverter backup keep every session running without interruption.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-home-heart'></i>
+                <h3>Air-Conditioned Hall</h3>
+                <p>A cool, calm, fully air-conditioned examination environment that keeps candidates focused.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-shield'></i>
+                <h3>Secure &amp; Monitored</h3>
+                <p>Full CCTV coverage and biometric candidate verification for exam integrity.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-group'></i>
+                <h3>Technical Support Team</h3>
+                <p>Certified staff on ground before, during and after every examination session.</p>
+            </div>
+        </div>
+        <h2 class="sub-heading">WHO CAN USE OUR CENTRE?</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <i class='bx bxs-graduation'></i>
+                <h3>External Candidates</h3>
+                <p>JAMB UTME and Direct Entry candidates booking the centre as their preferred examination venue.</p>
+            </div>
+            <div class="card">
+                <i class='bx bx-book-open'></i>
+                <h3>National Examinations</h3>
+                <p>Hosting for WAEC and NECO computer-based examinations and mock assessments.</p>
+            </div>
+            <div class="card">
+                <i class='bx bxs-school'></i>
+                <h3>Our Students</h3>
+                <p>Daily CBT practice integrated into the timetable — preventing exam anxiety through early platform exposure.</p>
+            </div>
+            <div class="card">
+                <i class='bx bx-laptop'></i>
+                <h3>Training &amp; Bookings</h3>
+                <p>Digital literacy training, plus external bookings for schools and organizations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWS ===== -->
+    <section class="news">
+        <h1 class="title">LATEST NEWS &amp; CAMPUS LIFE</h1>
+        <p class="section-sub">Stay updated with announcements from our campus</p>
+        <div class="news-grid">
+            <article class="news-card">
+                <div class="news-img"><i class='bx bxs-calendar-star'></i></div>
+                <div class="news-body">
+                    <span class="news-date">Admissions</span>
+                    <h2>Registration Now Open for 2026/2027 Academic Session</h2>
+                    <a href="admissions.html" class="read-more">Read Guidelines <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-img"><i class='bx bxs-wifi'></i></div>
+                <div class="news-body">
+                    <span class="news-date">CBT Centre</span>
+                    <h2>Higherground CBT Centre upgraded with high-speed fiber-optic connectivity for upcoming JAMB registration</h2>
+                    <a href="#cbt-centre" class="read-more">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-img"><i class='bx bxs-group'></i></div>
+                <div class="news-body">
+                    <span class="news-date">PTA</span>
+                    <h2>Parent-Teacher Association General Meeting schedule updates for first term</h2>
+                    <a href="#" class="read-more">Download Agenda <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials">
+        <h1 class="title">WHAT PARENTS &amp; CANDIDATES SAY</h1>
+        <p class="section-sub">Real feedback from our growing community</p>
+        <div class="testi-slider">
+            <div class="testi-slide active">
+                <i class='bx bxs-quote-alt-left quote-icon'></i>
+                <p>"The transition of my children into Higherground Boarding house has been incredible. Their grades improved, and their moral growth is highly commendable."</p>
+                <h3>Mrs. Adebayo O. — JSS3 &amp; SSS2 Parent</h3>
+            </div>
+            <div class="testi-slide">
+                <i class='bx bxs-quote-alt-left quote-icon'></i>
+                <p>"Taking my JAMB exam at the Higherground CBT centre was smooth. Excellent computers, cold air-conditioning, and no network delays throughout the process."</p>
+                <h3>Chidi K. — External UTME Candidate</h3>
+            </div>
+        </div>
+        <div class="testi-dots">
+            <span class="dot t-dot active" data-index="0"></span>
+            <span class="dot t-dot" data-index="1"></span>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+        <p class="section-tag">CONTACT US</p>
+        <h1 class="title">GET IN TOUCH</h1>
+        <p class="section-sub">Send us a message or reach us through any channel below</p>
+        <div class="contact-grid">
+            <div class="info-card">
+                <h3>Contact Information</h3>
+                <div class="info-line">
+                    <i class='bx bx-map'></i>
+                    <span>No. 28, Higherground Drive, off Ofiran Ayeteju, Lekki-Epe Expressway, Ibeju-Lekki, Lagos, Nigeria (105101)</span>
+                </div>
+                <div class="info-line">
+                    <i class='bx bx-phone'></i>
+                    <span>+234 813 453 4567<br>+234 802 526 9529</span>
+                </div>
+                <div class="info-line">
+                    <i class='bx bx-envelope'></i>
+                    <span>contact@highergroundacademy.com<br>highergroundsecondary@gmail.com</span>
+                </div>
+                <div class="info-line">
+                    <i class='bx bx-time-five'></i>
+                    <span>Monday – Friday: 7:30 AM – 5:00 PM</span>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="e.g. 0803 000 0000">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">— Select a subject —</option>
+                            <option>Admission Enquiry</option>
+                            <option>Fees &amp; Payment</option>
+                            <option>CBT Centre Booking</option>
+                            <option>Boarding House</option>
+                            <option>School Tour</option>
+                            <option>Courses &amp; Programmes</option>
+                            <option>General Enquiry</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" required placeholder="How can we help you?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+                <p class="form-status" id="form-status" role="status"></p>
+            </form>
+        </div>
+
+        <!-- To add a live map, replace the div below with your Google Maps embed iframe -->
+        <div class="map-placeholder">
+            <i class='bx bx-map'></i>
+            <h2>Find Us in Ibeju-Lekki</h2>
+            <p>No. 28, Higherground Drive, off Ofiran Ayeteju, Lekki-Epe Expressway, Lagos</p>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Higherground Academy</h3>
+                <p class="footer-about">Building global leaders through sound academic platforms, moral integrity, and technological fluency along the Ibeju-Lekki axis.</p>
+                <div class="footer-social">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Academics &amp; Portals</h3>
+                <ul>
+                    <li><a href="academics.html">Preschool &amp; Primary Track</a></li>
+                    <li><a href="academics.html">Secondary School Track</a></li>
+                    <li><a href="#cbt-centre">Certified CBT Centre Booking</a></li>
+                    <li><a href="#">Student Portal Login</a></li>
+                    <li><a href="#">Parent Portal Access</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Navigation</h3>
+                <ul>
+                    <li><a href="#about">About Our Mission</a></li>
+                    <li><a href="admissions.html">Admission Guidelines</a></li>
+                    <li><a href="#facilities">Campus Gallery</a></li>
+                    <li><a href="#">Employment / Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact &amp; Location</h3>
+                <ul class="footer-contact">
+                    <li><i class='bx bx-map'></i> No. 28, Higherground Drive, off Ofiran Ayeteju, Lekki-Epe Expressway, Ibeju-Lekki, Lagos, Nigeria (105101)</li>
+                    <li><i class='bx bx-phone'></i> +234 813 453 4567 | +234 802 526 9529</li>
+                    <li><i class='bx bx-envelope'></i> contact@highergroundacademy.com</li>
+                    <li><i class='bx bx-envelope'></i> highergroundsecondary@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © 2026 Higherground Academy. All Rights Reserved. | Designed and Developed by DeeCoder Technologies</p>
+        </div>
+    </footer>
+
+    <script src="submission-store.js"></script>
+    <script>
+        // ===== MOBILE MENU =====
+        var menuToggle = document.getElementById('menu-toggle');
+        var navList = document.getElementById('nav-list');
+        function setMenuOpen(isOpen) {
+            navList.classList.toggle('open', isOpen);
+            menuToggle.classList.toggle('bx-menu', !isOpen);
+            menuToggle.classList.toggle('bx-x', isOpen);
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+        }
+        menuToggle.addEventListener('click', function () {
+            setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
+        });
+        navList.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () { setMenuOpen(false); });
+        });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') setMenuOpen(false);
+        });
+
+        // ===== HERO SLIDER =====
+        var slides = document.querySelectorAll('.hero-slide');
+        var dotsWrap = document.getElementById('slider-dots');
+        var current = 0, timer;
+        slides.forEach(function (_, i) {
+            var dot = document.createElement('span');
+            dot.className = 'dot' + (i === 0 ? ' active' : '');
+            dot.addEventListener('click', function () { showSlide(i); });
+            dotsWrap.appendChild(dot);
+        });
+        var dots = dotsWrap.querySelectorAll('.dot');
+        function showSlide(i) {
+            slides[current].classList.remove('active');
+            dots[current].classList.remove('active');
+            current = (i + slides.length) % slides.length;
+            slides[current].classList.add('active');
+            dots[current].classList.add('active');
+            restartTimer();
+        }
+        function restartTimer() {
+            clearInterval(timer);
+            timer = setInterval(function () { showSlide(current + 1); }, 6000);
+        }
+        document.getElementById('next-slide').addEventListener('click', function () { showSlide(current + 1); });
+        document.getElementById('prev-slide').addEventListener('click', function () { showSlide(current - 1); });
+        restartTimer();
+
+        // ===== ANIMATED COUNTERS =====
+        var counters = document.querySelectorAll('.counter');
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                var el = entry.target;
+                var target = +el.dataset.target;
+                var suffix = el.dataset.suffix || '';
+                var count = 0;
+                var step = Math.max(1, Math.ceil(target / 60));
+                function tick() {
+                    count += step;
+                    el.textContent = (count >= target ? target : count) + suffix;
+                    if (count < target) requestAnimationFrame(tick);
+                }
+                tick();
+                observer.unobserve(el);
+            });
+        }, { threshold: 0.5 });
+        counters.forEach(function (c) { observer.observe(c); });
+
+        // ===== TESTIMONIAL SLIDER =====
+        var tSlides = document.querySelectorAll('.testi-slide');
+        var tDots = document.querySelectorAll('.t-dot');
+        var tIndex = 0;
+        tDots.forEach(function (dot) {
+            dot.addEventListener('click', function () { setTesti(+dot.dataset.index); });
+        });
+        function setTesti(i) {
+            tSlides[tIndex].classList.remove('active');
+            tDots[tIndex].classList.remove('active');
+            tIndex = i;
+            tSlides[tIndex].classList.add('active');
+            tDots[tIndex].classList.add('active');
+        }
+        setInterval(function () { setTesti((tIndex + 1) % tSlides.length); }, 7000);
+
+        // ===== CONTACT FORM =====
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (this.dataset.saving === 'true') return;
+            var form = this;
+            var status = document.getElementById('form-status');
+            var submitButton = form.querySelector('[type="submit"]');
+            var formData = new FormData(form);
+            var fields = {};
+            formData.forEach(function (value, key) { fields[key] = String(value); });
+            var subject = fields.subject;
+            var category = subject === 'General Enquiry' || subject === 'Admission Enquiry'
+                ? 'general_inquiry'
+                : subject === 'Courses & Programmes'
+                    ? 'course_inquiry'
+                    : subject === 'Other'
+                        ? 'other_request'
+                        : 'contact_message';
+
+            form.dataset.saving = 'true';
+            submitButton.disabled = true;
+            submitButton.textContent = 'Saving…';
+            SubmissionStore.create({
+                formId: form.id,
+                sourcePage: window.location.pathname,
+                category: category,
+                name: fields.name,
+                email: fields.email,
+                phone: fields.phone,
+                subject: subject,
+                message: fields.message,
+                fields: fields
+            }, []).then(function () {
+                status.classList.remove('error-status');
+                status.textContent = '✓ Your message has been saved in this browser. This frontend-only form does not deliver it to school staff on another device.';
+                status.style.display = 'block';
+                form.reset();
+                window.setTimeout(function () { status.style.display = 'none'; }, 10000);
+            }).catch(function (error) {
+                console.error('Could not save the contact submission.', error);
+                status.classList.add('error-status');
+                status.textContent = 'Your message could not be saved in this browser. Please try again or contact the school by phone.';
+                status.style.display = 'block';
+            }).then(function () {
+                form.dataset.saving = 'false';
+                submitButton.disabled = false;
+                submitButton.textContent = 'Send Message';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Admin Dashboard | Higherground Academy</title>
+    <link rel="stylesheet" href="admin.css?v=2">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <script src="submission-store.js" defer></script>
+    <script src="admin-service.js" defer></script>
+    <script src="admin.js" defer></script>
+</head>
+<body class="admin-body">
+    <div class="app-shell">
+        <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+        <aside class="sidebar" id="sidebar" aria-label="Admin navigation">
+            <a class="brand" href="admin.html" aria-label="Higherground Academy admin dashboard">
+                <img src="img/logo.jpg" alt="">
+                <span class="brand-copy">
+                    <strong>Higherground</strong>
+                    <small>ACADEMY ADMIN</small>
+                </span>
+            </a>
+
+            <div class="workspace-label">WORKSPACE</div>
+            <nav class="side-nav">
+                <button class="nav-link active" type="button" data-view="overview">
+                    <i class="bx bx-grid-alt"></i><span>Overview</span>
+                </button>
+                <button class="nav-link" type="button" data-view="submissions">
+                    <i class="bx bx-inbox"></i><span>All Submissions</span><span class="nav-count" id="submission-nav-count">0</span>
+                </button>
+                <button class="nav-link" type="button" data-view="requests">
+                    <i class="bx bx-message-square-detail"></i><span>User Requests</span><span class="nav-count" id="request-nav-count">0</span>
+                </button>
+                <button class="nav-link" type="button" data-view="admissions">
+                    <i class="bx bx-file"></i><span>Admission Applications</span><span class="nav-count" id="admission-nav-count">0</span>
+                </button>
+                <button class="nav-link" type="button" data-view="users">
+                    <i class="bx bx-group"></i><span>User Management</span>
+                </button>
+                <button class="nav-link" type="button" data-view="activity">
+                    <i class="bx bx-history"></i><span>Activity &amp; Alerts</span><span class="nav-dot" id="activity-nav-dot" aria-label="Unread notifications"></span>
+                </button>
+                <button class="nav-link" type="button" data-view="settings">
+                    <i class="bx bx-cog"></i><span>Settings</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="connection-card">
+                    <span class="connection-icon"><i class="bx bx-cloud"></i></span>
+                    <div><strong>Submission storage</strong><small id="sidebar-storage-status">Opening local storage</small></div>
+                    <span class="connection-dot" id="sidebar-storage-dot" aria-label="Local submission storage opening"></span>
+                </div>
+                <button class="sidebar-help" type="button" data-view="settings">
+                    <i class="bx bx-cog"></i><span>Settings &amp; integration</span><i class="bx bx-chevron-right"></i>
+                </button>
+                <div class="sidebar-version">HIGHERGROUND ADMIN <span>v1.0</span></div>
+            </div>
+        </aside>
+
+        <div class="main-shell">
+            <header class="topbar">
+                <div class="topbar-leading">
+                    <button class="icon-button mobile-menu-button" type="button" id="mobile-menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+                        <i class="bx bx-menu"></i>
+                    </button>
+                    <div class="topbar-title">
+                        <span class="eyebrow">HIGHERGROUND ACADEMY</span>
+                        <h1 id="current-title">Overview</h1>
+                    </div>
+                </div>
+
+                <div class="topbar-actions">
+                    <label class="global-search">
+                        <button class="search-open-button" type="button" data-action="toggle-search" aria-label="Search dashboard"><i class="bx bx-search"></i></button>
+                        <input id="global-search-input" type="search" placeholder="Search dashboard..." autocomplete="off" aria-label="Search dashboard">
+                        <kbd>⌘ K</kbd>
+                    </label>
+                    <button class="icon-button refresh-button" type="button" data-action="refresh" aria-label="Refresh dashboard" title="Refresh dashboard">
+                        <i class="bx bx-refresh"></i>
+                    </button>
+                    <button class="icon-button" type="button" data-action="toggle-theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+                        <i class="bx bx-moon" id="theme-icon"></i>
+                    </button>
+                    <div class="popover-anchor">
+                        <button class="icon-button notification-button" type="button" data-action="toggle-notifications" aria-label="Open notifications" aria-expanded="false">
+                            <i class="bx bx-bell"></i><span class="notification-indicator" id="notification-indicator"></span>
+                        </button>
+                        <div class="popover notification-popover" id="notification-popover" hidden></div>
+                    </div>
+                    <button class="icon-button settings-button" type="button" data-view="settings" aria-label="Open settings" title="Settings">
+                        <i class="bx bx-cog"></i>
+                    </button>
+                </div>
+                <div class="global-search-results" id="global-search-results" hidden></div>
+            </header>
+
+            <main class="page-main" id="main-content">
+                <div class="page-content" id="page-content" aria-live="polite"></div>
+            </main>
+            <footer class="main-footer">
+                <span>Higherground Academy Administration</span>
+                <span><i class="bx bx-hdd"></i> Stored in this browser only</span>
+            </footer>
+        </div>
+    </div>
+
+    <div class="modal-root" id="modal-root"></div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions | Higherground Academy</title>
+    <link rel="stylesheet" href="/higher.css?v=4">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span><i class='bx bx-envelope'></i> info@highergroundacademy.com</span>
+            <span><i class='bx bx-phone-call'></i> +234 813 453 4567</span>
+            <span><i class='bx bx-time-five'></i> School Hours: Mon - Fri (7:30 AM - 5:00 PM)</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+            <a href="#"><i class='bx bxl-twitter'></i></a>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo"><img src="img/logo.jpg" alt="Higherground Academy logo"></div>
+        <ul id="nav-list">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="higher.html#about">About Us</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="#cbt-centre">CBT Centre</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <div class="header-cta">
+            <button class="btn-ghost" onclick="location.href='#'">Portal Login</button>
+            <button class="btn-solid" onclick="location.href='#apply'">Enrollment Portal</button>
+        </div>
+        <button type="button" class="bx bx-menu menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-list"></button>
+    </header>
+
+    <section class="page-banner">
+        <h1>Admissions</h1>
+        <p>Registration is now open for the 2026/2027 academic session.</p>
+    </section>
+
+    <section>
+        <h1 class="title">HOW TO APPLY</h1>
+        <p class="section-sub">Five simple steps to join the Higherground family</p>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h3>Submit Application</h3>
+                <p>Complete the online application form below or collect one at the school admin office.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h3>Entrance Assessment</h3>
+                <p>Age-appropriate test covering English, Mathematics and General Paper.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h3>Interview</h3>
+                <p>A short, friendly interaction with the child and parents/guardians.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">4</div>
+                <h3>Offer &amp; Payment</h3>
+                <p>Receive your offer letter and secure the place with our flexible termly payment options.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">5</div>
+                <h3>Resumption &amp; Orientation</h3>
+                <p>Welcome pack, house allocation and orientation for new students and parents.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APPLICATION FORM (MULTI-STEP) ===== -->
+    <section class="alt-bg" id="apply">
+        <p class="section-tag">APPLICATION FORM</p>
+        <h1 class="title">APPLY FOR ADMISSION</h1>
+        <p class="section-sub">Four quick steps — then review and submit</p>
+        <div class="apply-grid">
+            <div class="apply-side">
+                <h3>Before You Begin</h3>
+                <p>Have soft copies (PDF, JPG or PNG) of the following documents ready to upload in Step 3:</p>
+                <ul class="apply-checklist">
+                    <li><i class='bx bx-check-circle'></i> Birth certificate / declaration of age</li>
+                    <li><i class='bx bx-check-circle'></i> Last two terms' academic reports</li>
+                    <li><i class='bx bx-check-circle'></i> Four recent passport photographs</li>
+                    <li><i class='bx bx-check-circle'></i> Transfer certificate (transferring students — optional)</li>
+                </ul>
+                <h3>Need Help?</h3>
+                <div class="apply-contact">
+                    <p><i class='bx bx-phone'></i> +234 813 453 4567</p>
+                    <p><i class='bx bx-envelope'></i> contact@highergroundacademy.com</p>
+                    <p><i class='bx bx-time-five'></i> Mon – Fri: 7:30 AM – 5:00 PM</p>
+                </div>
+            </div>
+
+            <form class="apply-form" id="application-form" method="POST" enctype="multipart/form-data" novalidate>
+                <!-- Hidden FormSubmit configuration -->
+                <input type="hidden" name="_subject" value="New Admission Application — Higherground Academy Website">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+
+                <!-- Progress tracker -->
+                <div class="progress-steps">
+                    <div class="progress-step active" data-num="1"><span class="step-name">Student</span></div>
+                    <div class="progress-step" data-num="2"><span class="step-name">Parent / Guardian</span></div>
+                    <div class="progress-step" data-num="3"><span class="step-name">Documents</span></div>
+                    <div class="progress-step" data-num="4"><span class="step-name">Extra Info</span></div>
+                    <div class="progress-step" data-num="5"><span class="step-name">Review</span></div>
+                </div>
+
+                <!-- STEP 1: STUDENT -->
+                <div class="form-step active" data-step="1">
+                    <h3 class="form-section-title first">Step 1 — Student Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="student-name">Child's Full Name *</label>
+                            <input type="text" id="student-name" name="student_name" required placeholder="Enter child's full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="dob">Date of Birth *</label>
+                            <input type="date" id="dob" name="date_of_birth" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="gender">Gender *</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">— Select gender —</option>
+                                <option>Male</option>
+                                <option>Female</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="class-applying">Class Applying For *</label>
+                            <select id="class-applying" name="class_applying_for" required>
+                                <option value="">— Select a class —</option>
+                                <optgroup label="Early Years">
+                                    <option>Creche</option>
+                                    <option>Nursery 1</option>
+                                    <option>Nursery 2</option>
+                                    <option>Kindergarten</option>
+                                </optgroup>
+                                <optgroup label="Primary">
+                                    <option>Basic 1</option>
+                                    <option>Basic 2</option>
+                                    <option>Basic 3</option>
+                                    <option>Basic 4</option>
+                                    <option>Basic 5</option>
+                                    <option>Basic 6</option>
+                                </optgroup>
+                                <optgroup label="Secondary">
+                                    <option>JSS 1</option>
+                                    <option>JSS 2</option>
+                                    <option>JSS 3</option>
+                                    <option>SSS 1</option>
+                                    <option>SSS 2</option>
+                                    <option>SSS 3</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="prev-school">Present / Previous School (Optional)</label>
+                        <input type="text" id="prev-school" name="previous_school" placeholder="Name of current or last school attended">
+                    </div>
+                </div>
+
+                <!-- STEP 2: PARENT -->
+                <div class="form-step" data-step="2">
+                    <h3 class="form-section-title first">Step 2 — Parent / Guardian Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="parent-name">Parent / Guardian Full Name *</label>
+                            <input type="text" id="parent-name" name="parent_full_name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="relationship">Relationship to Child *</label>
+                            <select id="relationship" name="relationship" required>
+                                <option value="">— Select relationship —</option>
+                                <option>Father</option>
+                                <option>Mother</option>
+                                <option>Guardian</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="e.g. 0803 000 0000">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="you@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Home Address *</label>
+                        <input type="text" id="address" name="home_address" required placeholder="Enter your home address">
+                    </div>
+                </div>
+
+                <!-- STEP 3: DOCUMENTS -->
+                <div class="form-step" data-step="3">
+                    <h3 class="form-section-title first">Step 3 — Document Uploads</h3>
+                    <p class="upload-hint">Upload clear scans or photos. Accepted formats: PDF, JPG, PNG (max 2MB each).</p>
+
+                    <div class="upload-group">
+                        <label class="upload-label">Birth Certificate / Declaration of Age *</label>
+                        <label class="upload-box" for="doc-birth">
+                            <i class='bx bx-cloud-upload'></i>
+                            <span class="upload-text">Click to upload file</span>
+                            <span class="file-name" id="file-birth">No file chosen</span>
+                        </label>
+                        <input type="file" id="doc-birth" name="birth_certificate" accept=".pdf,.jpg,.jpeg,.png" required>
+                    </div>
+
+                    <div class="upload-group">
+                        <label class="upload-label">Last Two Terms' Academic Reports *</label>
+                        <label class="upload-box" for="doc-reports">
+                            <i class='bx bx-cloud-upload'></i>
+                            <span class="upload-text">Click to upload file</span>
+                            <span class="file-name" id="file-reports">No file chosen</span>
+                        </label>
+                        <input type="file" id="doc-reports" name="academic_reports" accept=".pdf,.jpg,.jpeg,.png" required>
+                    </div>
+
+                    <div class="upload-group">
+                        <label class="upload-label">Four Recent Passport Photographs *</label>
+                        <label class="upload-box" for="doc-passport">
+                            <i class='bx bx-cloud-upload'></i>
+                            <span class="upload-text">Click to upload file</span>
+                            <span class="file-name" id="file-passport">No file chosen</span>
+                        </label>
+                        <input type="file" id="doc-passport" name="passport_photographs" accept=".pdf,.jpg,.jpeg,.png" required>
+                        <p class="upload-note">You may combine all four photos into a single image or PDF before uploading.</p>
+                    </div>
+
+                    <div class="upload-group">
+                        <label class="upload-label">Transfer Certificate (Transferring Students — Optional)</label>
+                        <label class="upload-box" for="doc-transfer">
+                            <i class='bx bx-cloud-upload'></i>
+                            <span class="upload-text">Click to upload file</span>
+                            <span class="file-name" id="file-transfer">No file chosen</span>
+                        </label>
+                        <input type="file" id="doc-transfer" name="transfer_certificate" accept=".pdf,.jpg,.jpeg,.png">
+                    </div>
+                </div>
+
+                <!-- STEP 4: ADDITIONAL -->
+                <div class="form-step" data-step="4">
+                    <h3 class="form-section-title first">Step 4 — Additional Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="boarding">Boarding Preference *</label>
+                            <select id="boarding" name="boarding_preference" required>
+                                <option value="">— Select preference —</option>
+                                <option>Day Student</option>
+                                <option>Boarding Student</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="hear-about">How Did You Hear About Us?</label>
+                            <select id="hear-about" name="heard_about_us_via">
+                                <option value="">— Select an option —</option>
+                                <option>Friend / Family</option>
+                                <option>Social Media</option>
+                                <option>Google Search</option>
+                                <option>Church / Mosque</option>
+                                <option>School Event</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Additional Message (Optional)</label>
+                        <textarea id="message" name="additional_message" placeholder="Any questions or information we should know?"></textarea>
+                    </div>
+                </div>
+
+                <!-- STEP 5: REVIEW & SUBMIT -->
+                <div class="form-step" data-step="5">
+                    <h3 class="form-section-title first">Step 5 — Review Your Application</h3>
+                    <p class="preview-note">Please confirm all details below are correct. Use the <strong>Edit</strong> buttons to make changes, then submit.</p>
+                    <div id="preview-area"></div>
+                </div>
+
+                <!-- Navigation -->
+                <p class="step-error" id="step-error">Please complete the required fields highlighted in red before continuing.</p>
+                <div class="form-nav">
+                    <button type="button" class="nav-btn back-btn" id="btn-back" disabled>Back</button>
+                    <button type="button" class="nav-btn next-btn" id="btn-next">Next</button>
+                    <button type="submit" class="submit-btn" id="btn-submit" style="display: none;">Confirm &amp; Submit</button>
+                </div>
+                <p class="form-status" id="apply-status">✓ Application submitted successfully! Our admissions team will contact you within 48 hours.</p>
+            </form>
+        </div>
+
+        <!-- Hidden iframe: receives the form response so the user stays on this page -->
+        <iframe name="form-submit-frame" id="form-submit-frame" style="display:none;" title="form-submit-frame"></iframe>
+    </section>
+
+    <section>
+        <h1 class="title">ADMISSION REQUIREMENTS</h1>
+        <p class="section-sub">Please come along with the following documents</p>
+        <div class="req-grid">
+            <div class="req-item"><i class='bx bx-check-circle'></i> Completed application form</div>
+            <div class="req-item"><i class='bx bx-check-circle'></i> Birth certificate / declaration of age</div>
+            <div class="req-item"><i class='bx bx-check-circle'></i> Last two terms' academic reports</div>
+            <div class="req-item"><i class='bx bx-check-circle'></i> Transfer certificate (for transferring students)</div>
+            <div class="req-item"><i class='bx bx-check-circle'></i> Four recent passport photographs</div>
+            <div class="req-item"><i class='bx bx-check-circle'></i> Immunization record (Early Years applicants)</div>
+        </div>
+    </section>
+
+    <section class="alt-bg">
+        <h1 class="title">FEES &amp; PAYMENT OPTIONS</h1>
+        <p class="section-sub">Structured for parent ease</p>
+        <div class="cards-grid">
+            <div class="card">
+                <i class='bx bxs-wallet'></i>
+                <h3>Flexible Termly Plans</h3>
+                <p>Structured termly school fee structures that spread costs comfortably across each term.</p>
+            </div>
+            <div class="card">
+                <i class='bx bx-handshake'></i>
+                <h3>Tuition Finance Partners</h3>
+                <p>Financial relief partnerships providing external access to flexible tuition finance options.</p>
+            </div>
+            <div class="card">
+                <i class='bx bx-support'></i>
+                <h3>Bursary Desk</h3>
+                <p>For detailed fee structures and payment enquiries, call +234 813 453 4567 or email contact@highergroundacademy.com.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-band">
+        <h2>Start Your Application Today</h2>
+        <p>Fill the online form or call our admissions team — we'll guide you every step of the way.</p>
+        <a href="#apply" class="solid">Fill the Application Form</a>
+        <a href="tel:+2348134534567">Call: +234 813 453 4567</a>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Higherground Academy</h3>
+                <p class="footer-about">Building global leaders through sound academic platforms, moral integrity, and technological fluency along the Ibeju-Lekki axis.</p>
+                <div class="footer-social">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Academics &amp; Portals</h3>
+                <ul>
+                    <li><a href="academics.html">Preschool &amp; Primary Track</a></li>
+                    <li><a href="academics.html">Secondary School Track</a></li>
+                    <li><a href="index.html#cbt-centre">Certified CBT Centre Booking</a></li>
+                    <li><a href="#">Student Portal Login</a></li>
+                    <li><a href="#">Parent Portal Access</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Navigation</h3>
+                <ul>
+                    <li><a href="index.html#about">About Our Mission</a></li>
+                    <li><a href="admissions.html">Admission Guidelines</a></li>
+                    <li><a href="index.html#facilities">Campus Gallery</a></li>
+                    <li><a href="#">Employment / Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact &amp; Location</h3>
+                <ul class="footer-contact">
+                    <li><i class='bx bx-map'></i> No. 28, Higherground Drive, off Ofiran Ayeteju, Lekki-Epe Expressway, Ibeju-Lekki, Lagos, Nigeria (105101)</li>
+                    <li><i class='bx bx-phone'></i> +234 813 453 4567 | +234 802 526 9529</li>
+                    <li><i class='bx bx-envelope'></i> contact@highergroundacademy.com</li>
+                    <li><i class='bx bx-envelope'></i> highergroundsecondary@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © 2026 Higherground Academy. All Rights Reserved. | Designed and Developed by DeeCoder Technologies</p>
+        </div>
+    </footer>
+
+    <script src="submission-store.js"></script>
+    <script>
+        // ============ WHERE APPLICATIONS ARE EMAILED ============
+        // FormSubmit delivers the form (with attachments) to this email.
+        // Change it here if the school's receiving email changes.
+        var SUBMIT_EMAIL = 'contact@highergroundacademy.com';
+        var SUBMIT_ENDPOINT = 'https://formsubmit.co/' + SUBMIT_EMAIL;
+
+        // ===== MOBILE MENU =====
+        var menuToggle = document.getElementById('menu-toggle');
+        var navList = document.getElementById('nav-list');
+        function setMenuOpen(isOpen) {
+            navList.classList.toggle('open', isOpen);
+            menuToggle.classList.toggle('bx-menu', !isOpen);
+            menuToggle.classList.toggle('bx-x', isOpen);
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+        }
+        menuToggle.addEventListener('click', function () {
+            setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
+        });
+        navList.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () { setMenuOpen(false); });
+        });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') setMenuOpen(false);
+        });
+
+        // ===== MULTI-STEP FORM WIZARD =====
+        var form = document.getElementById('application-form');
+        var steps = form.querySelectorAll('.form-step');
+        var pills = form.querySelectorAll('.progress-step');
+        var btnBack = document.getElementById('btn-back');
+        var btnNext = document.getElementById('btn-next');
+        var btnSubmit = document.getElementById('btn-submit');
+        var stepError = document.getElementById('step-error');
+        var applyStatus = document.getElementById('apply-status');
+        var totalSteps = steps.length;
+        var stepIndex = 0;
+        var isSending = false;
+
+        function esc(text) {
+            var d = document.createElement('div');
+            d.textContent = text;
+            return d.innerHTML;
+        }
+
+        function showStep(i) {
+            stepIndex = i;
+            steps.forEach(function (s) { s.classList.remove('active'); });
+            steps[i].classList.add('active');
+            pills.forEach(function (p, idx) {
+                p.classList.toggle('active', idx === i);
+                p.classList.toggle('done', idx < i);
+            });
+            btnBack.disabled = (i === 0);
+            btnNext.style.display = (i === totalSteps - 1) ? 'none' : 'block';
+            btnSubmit.style.display = (i === totalSteps - 1) ? 'block' : 'none';
+            btnNext.textContent = (i === totalSteps - 2) ? 'Review Application' : 'Next';
+            hideStepError();
+            form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function validateStep(i) {
+            var ok = true;
+            steps[i].querySelectorAll('[required]').forEach(function (field) {
+                var group = field.closest('.form-group') || field.closest('.upload-group');
+                var valid;
+                if (field.type === 'file') {
+                    valid = field.files.length > 0;
+                } else {
+                    valid = field.checkValidity();
+                }
+                if (!valid) {
+                    ok = false;
+                    if (group) group.classList.add('invalid');
+                } else if (group) {
+                    group.classList.remove('invalid');
+                }
+            });
+            return ok;
+        }
+
+        function hideStepError() { stepError.classList.remove('show'); }
+
+        // ===== REVIEW / PREVIEW =====
+        function buildPreview() {
+            var groups = [
+                { title: 'Student Information', step: 0, fields: [['student-name', "Child's Full Name"], ['dob', 'Date of Birth'], ['gender', 'Gender'], ['class-applying', 'Class Applying For'], ['prev-school', 'Previous School']] },
+                { title: 'Parent / Guardian Information', step: 1, fields: [['parent-name', 'Full Name'], ['relationship', 'Relationship'], ['phone', 'Phone Number'], ['email', 'Email Address'], ['address', 'Home Address']] },
+                { title: 'Documents Uploaded', step: 2, files: [['doc-birth', 'Birth Certificate'], ['doc-reports', 'Academic Reports'], ['doc-passport', 'Passport Photos'], ['doc-transfer', 'Transfer Certificate']] },
+                { title: 'Additional Information', step: 3, fields: [['boarding', 'Boarding Preference'], ['hear-about', 'Heard About Us Via'], ['message', 'Message']] }
+            ];
+            var optionalIds = ['prev-school', 'hear-about', 'message', 'doc-transfer'];
+            var html = '';
+
+            groups.forEach(function (g) {
+                html += '<div class="preview-group"><div class="preview-head"><h4>' + esc(g.title) + '</h4>' +
+                        '<button type="button" class="preview-edit" data-step="' + g.step + '">Edit</button></div><div class="preview-rows">';
+                if (g.fields) {
+                    g.fields.forEach(function (f) {
+                        var el = document.getElementById(f[0]);
+                        var val = el.value.trim();
+                        if (f[0] === 'dob' && val) {
+                            var d = new Date(val + 'T00:00:00');
+                            val = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+                        }
+                        var muted = val === '';
+                        var shown = val !== '' ? esc(val) : (optionalIds.indexOf(f[0]) !== -1 ? 'Not provided' : '—');
+                        html += '<div class="preview-row"><span class="p-label">' + esc(f[1]) + ':</span>' +
+                                '<span class="p-value' + (muted ? ' muted' : '') + '">' + shown + '</span></div>';
+                    });
+                }
+                if (g.files) {
+                    g.files.forEach(function (f) {
+                        var el = document.getElementById(f[0]);
+                        var val = el.files.length ? el.files[0].name : '';
+                        var muted = val === '';
+                        var shown = val !== '' ? esc(val) : (f[0] === 'doc-transfer' ? 'Not provided (optional)' : 'Not uploaded');
+                        html += '<div class="preview-row"><span class="p-label">' + esc(f[1]) + ':</span>' +
+                                '<span class="p-value' + (muted ? ' muted' : '') + '">' + shown + '</span></div>';
+                    });
+                }
+                html += '</div></div>';
+            });
+
+            document.getElementById('preview-area').innerHTML = html;
+            document.querySelectorAll('#preview-area .preview-edit').forEach(function (b) {
+                b.addEventListener('click', function () { showStep(+this.dataset.step); });
+            });
+        }
+
+        // ===== NAVIGATION =====
+        btnNext.addEventListener('click', function () {
+            if (!validateStep(stepIndex)) {
+                stepError.classList.add('show');
+                return;
+            }
+            hideStepError();
+            if (stepIndex === totalSteps - 2) buildPreview();
+            showStep(stepIndex + 1);
+        });
+
+        btnBack.addEventListener('click', function () {
+            showStep(stepIndex - 1);
+        });
+
+        // Clear red highlight as the user fixes a field
+        form.querySelectorAll('input, select, textarea').forEach(function (field) {
+            ['input', 'change'].forEach(function (evt) {
+                field.addEventListener(evt, function () {
+                    var group = this.closest('.form-group') || this.closest('.upload-group');
+                    if (group) group.classList.remove('invalid');
+                });
+            });
+        });
+
+        // Show chosen file name in each upload box
+        form.querySelectorAll('.upload-group input[type="file"]').forEach(function (input) {
+            input.addEventListener('change', function () {
+                var span = document.getElementById('file-' + this.id.replace('doc-', ''));
+                if (this.files.length > 0) {
+                    span.textContent = this.files[0].name;
+                } else {
+                    span.textContent = 'No file chosen';
+                }
+            });
+        });
+
+        // ===== FINAL SUBMISSION =====
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (isSending) return;
+
+            // Re-validate EVERY step; jump to the first one that fails
+            var firstInvalid = -1;
+            steps.forEach(function (_, i) {
+                if (!validateStep(i) && firstInvalid === -1) firstInvalid = i;
+            });
+            if (firstInvalid !== -1) {
+                showStep(firstInvalid);
+                stepError.classList.add('show');
+                return;
+            }
+
+            isSending = true;
+            btnSubmit.disabled = true;
+            btnSubmit.textContent = 'Saving…';
+            applyStatus.classList.remove('error-status');
+            applyStatus.textContent = 'Saving your application…';
+            applyStatus.style.display = 'block';
+
+            var formData = new FormData(form);
+            var fields = {};
+            var files = [];
+            formData.forEach(function (value, key) {
+                if (key.charAt(0) === '_') return;
+                if (value instanceof File) {
+                    if (value.size > 0) {
+                        fields[key] = value.name;
+                        files.push({ field: key, file: value });
+                    }
+                    return;
+                }
+                fields[key] = String(value);
+            });
+
+            SubmissionStore.create({
+                formId: form.id,
+                sourcePage: window.location.pathname,
+                category: 'admission_application',
+                name: fields.parent_full_name || fields.student_name || '',
+                email: fields.email || '',
+                phone: fields.phone || '',
+                subject: fields.class_applying_for || 'Admission application',
+                message: fields.additional_message || '',
+                fields: fields
+            }, files).then(function () {
+                form.action = SUBMIT_ENDPOINT;
+                form.target = 'form-submit-frame';
+                btnSubmit.textContent = 'Sending…';
+                form.submit();
+            }).catch(function (error) {
+                console.error('Could not save the admission submission.', error);
+                isSending = false;
+                btnSubmit.disabled = false;
+                btnSubmit.textContent = 'Confirm & Submit';
+                applyStatus.classList.add('error-status');
+                applyStatus.textContent = 'Your application could not be saved in this browser. Please try again or contact the school directly.';
+                applyStatus.style.display = 'block';
+            });
+        });
+
+        // When the hidden iframe loads a response, show success & reset
+        document.getElementById('form-submit-frame').addEventListener('load', function () {
+            if (!isSending) return;
+            isSending = false;
+            btnSubmit.disabled = false;
+            btnSubmit.textContent = 'Confirm & Submit';
+
+            applyStatus.classList.remove('error-status');
+            applyStatus.textContent = '✓ Your application was saved in this browser and submitted to the admissions email. The browser copy is not shared with administrators on other devices.';
+            applyStatus.style.display = 'block';
+            form.reset();
+            ['file-birth', 'file-reports', 'file-passport', 'file-transfer'].forEach(function (id) {
+                document.getElementById(id).textContent = 'No file chosen';
+            });
+            showStep(0);
+            applyStatus.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            setTimeout(function () { applyStatus.style.display = 'none'; }, 10000);
+        });
+    </script>
+</body>
+</html>
